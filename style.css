@@ -1,0 +1,60 @@
+body{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(https://images.unsplash.com/photo-1465056836041-7f43ac27dcb5?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    overflow: hidden;
+}
+
+h1{
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    align-items: center;
+    color: whitesmoke; 
+}
+
+.clock{
+    display: flex;
+}
+
+.clock div{
+    margin: 5px;
+    position: relative;
+}
+
+.clock span {
+    height: 80px;
+    width: 100px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    opacity: 0.8;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    background-color: rgba(255,255,255,0.25);
+    color: #ffffff;
+    
+}
+
+.clock .text{
+    height: 30px;
+    color: #e0e0e0;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    opacity: 0.8;
+}
+
+.clock #ampm{
+    bottom:0;
+    position: absolute;
+    width: 60px;
+    height: 30px;
+    font-size: 25px;
+}
